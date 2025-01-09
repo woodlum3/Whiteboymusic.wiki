@@ -1,0 +1,2 @@
+Welcome to the Whiteboymusic wiki!
+dig DOMAIN +nostats +nocomments +nocmd TXT woodlummusic.com/6f57e23e88
